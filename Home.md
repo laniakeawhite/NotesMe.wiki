@@ -1,1 +1,1 @@
-Welcome to the NotesMe wiki!
+![image](https://user-images.githubusercontent.com/104501826/190305508-01b2fd05-f2d6-4c27-9d38-8713109461a2.png)
